@@ -168,7 +168,7 @@
             "open_issues": 9,
             "owner": "beelzebub-labs",
             "repo": "beelzebub",
-            "stars": 2268,
+            "stars": 2276,
             "topics": [
               "acis",
               "agentic-ai-security",
@@ -206,11 +206,11 @@
             "id": 264154402,
             "language": "Go",
             "license": "MIT",
-            "last_commit": "2026-12-01T14:18:30Z",
-            "open_issues": 326,
+            "last_commit": "2026-12-02T16:34:37Z",
+            "open_issues": 315,
             "owner": "crowdsecurity",
             "repo": "crowdsec",
-            "stars": 15880,
+            "stars": 15899,
             "topics": [
               "anti-bot",
               "blocklist",
@@ -250,7 +250,7 @@
             "open_issues": 93,
             "owner": "LaurieWired",
             "repo": "GhidraMCP",
-            "stars": 12115,
+            "stars": 12134,
             "topics": []
           },
           "first_seen": "2026-08-28T14:19:02.871Z"
@@ -271,7 +271,7 @@
             "open_issues": 175,
             "owner": "yogeshojha",
             "repo": "rengine",
-            "stars": 8972,
+            "stars": 8974,
             "topics": [
               "bug-bounty",
               "bugbounty",
@@ -404,7 +404,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-01T19:09:42.571Z",
+    "last_updated": "2026-12-03T00:22:24.785Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome software, libraries, documents, books, resources and cools stuffs about security.",
@@ -416,7 +416,7 @@
       "open_issues": 33,
       "owner": "fabionoth",
       "repo": "awesome-cyber-security",
-      "stars": 1990,
+      "stars": 1991,
       "topics": [
         "certification",
         "cyber-security",
